@@ -1,17 +1,20 @@
 ---
-// Klantlogo-balk "Zij gingen je voor" (KAN-46). Logo's in src/data/home.js; nu placeholders.
+// Klantlogo-balk "Zij gingen je voor" (KAN-46). Logo's in src/data/home.js; zonder logo-bestanden blijft de balk verborgen.
 import { clientLogos } from '../data/home.js';
+const logos = clientLogos.filter((l) => l.src);
 ---
+{logos.length > 0 && (
 <section class="logos" aria-labelledby="logos-title">
   <div class="container">
     <h2 id="logos-title">Zij gingen je voor</h2>
     <ul class="logos-row">
-      {clientLogos.map((l, i) => (
+      {logos.map((l, i) => (
         <li class="reveal" style={`transition-delay:${i * 60}ms`}><img src={l.src} alt={l.name} width="180" height="60" loading="lazy" /></li>
       ))}
     </ul>
   </div>
 </section>
+)}
 
 <style>
   .logos { background: var(--c-white); padding: 48px 0 56px; text-align: center; }

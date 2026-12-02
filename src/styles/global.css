@@ -6,7 +6,7 @@
    ------------------------------------------------------------------ */
 :root {
   /* kleuren */
-  --c-red: #ff0000;        /* nav-rand, footer, accentkoppen */
+  --c-red: #bc0000;        /* nav-rand, footer, accentkoppen (revisie dec 2026: was #ff0000) */
   --c-red-dark: #bc0000;   /* knoppen, balken */
   --c-coral: #e45f5f;      /* hero-achtergronden, reviewkaart */
   --c-pink: #e9d0d0;       /* badge "Ook op jou locatie", FAQ-rijen */

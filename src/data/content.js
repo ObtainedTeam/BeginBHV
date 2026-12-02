@@ -2,30 +2,25 @@
 // vervangen door passende BeginBHV-copy. Pas aan waar nodig.
 
 export const clientReview = {
-  name: 'Voorbeeldbedrijf - Amsterdam',
+  name: 'Marcel Burger, eigenaar en oprichter Burger Support',
   logo: '',
   quote:
-    '“Dennis heeft ons hele team in één dag BHV-klaar gemaakt. Geen droge theorie maar echte scenario’s in onze eigen zaak: een collega die onwel wordt, een vetbrand in de keuken, de ontruiming via de achteruitgang. Iedereen ging naar huis met het gevoel dat ze het ook écht kunnen. De planning was flexibel en het certificaat hadden we dezelfde week binnen.”',
+    '“Dennis hebben wij als bureau leren kennen vanuit zijn rol als eigenaar van een beveiligingsbedrijf. Hij was altijd zichtbaar, gedreven en professioneel. Vooral het nakomen van de afspraken was zeer prettig en konden echt op hem bouwen. Door zijn positieve grondhouding, gedegen kennis van veiligheid en gezondheid en jarenlange praktische ervaring in het werkveld, is hij ook zeer geschikt voor het overdragen van kennis en kunde op het gebied van BHV. Wij kunnen Dennis en zijn bedrijf BeginBHV van harte aanbevelen als trainer op het gebied van BedrijfsHulpverlening.”',
 };
 
+// Echte reviews van klanten van Dennis, met toestemming geplaatst (dec 2026).
 export const studentReviews = [
   {
-    name: 'Bart Barterstra - Vliegend Vliegveld',
-    logo: '/images/review-eindhoven.png',
-    quote:
-      '“Duidelijke uitleg, veel oefenen en een trainer die precies weet waar het in de praktijk misgaat. Ik voelde me na deze dag voor het eerst echt zeker over reanimatie en de AED!”',
-  },
-  {
-    name: 'Sanne de Vries - Kinderopvang De Vlinder',
+    name: 'M. Pronk, M.E.P. Security',
     logo: '',
     quote:
-      '“De cursus was afgestemd op onze locatie met jonge kinderen. Praktisch, rustig en met humor gebracht. De herhaling plannen we volgend jaar zeker weer bij BeginBHV.”',
+      '“Met ons team van M.E.P. Security hebben we de BHV-cursus gevolgd bij Begin BHV. Dennis weet de stof op een leuke en leerzame manier over te brengen, met veel ruimte voor praktijk en vragen. Daardoor blijft het echt hangen en was het ook nog eens een gezellige dag. Wij zijn erg tevreden en raden Begin BHV van harte aan. Dennis, bedankt!”',
   },
   {
-    name: 'Mohammed El Idrissi - Bouwbedrijf Noord',
+    name: 'Floris van Amersfoort',
     logo: '',
     quote:
-      '“Op onze eigen bouwplaats getraind, inclusief de blusoefening. Dat maakt het verschil: je oefent waar je werkt. Certificaten waren binnen twee dagen geregeld.”',
+      '“Leuke training gehad. Fijne instructeur, hij legt alles goed uit en neemt tijd als je vragen hebt of iets niet helemaal snapt. Hij is erg professioneel.”',
   },
 ];
 

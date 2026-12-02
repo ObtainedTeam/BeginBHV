@@ -15,9 +15,9 @@ const { class: cls = '' } = Astro.props;
   /* volle breedte, ook binnen een container */
   .ecg { position: relative; width: 100vw; margin-left: calc(50% - 50vw); height: 100px; overflow: hidden; }
   .ecg svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .ecg-trace { stroke: #ff0000; stroke-width: 4px; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-  .ecg-trace.new { filter: drop-shadow(0 0 2px rgba(255,0,0,.45)) drop-shadow(0 1.5px 1.5px rgba(0,0,0,.2)); }
-  .ecg-trace.head { stroke-width: 4.5px; filter: drop-shadow(0 0 6px rgba(255,0,0,.9)); }
+  .ecg-trace { stroke: #bc0000; stroke-width: 4px; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  .ecg-trace.new { filter: drop-shadow(0 0 2px rgba(188,0,0,.45)) drop-shadow(0 1.5px 1.5px rgba(0,0,0,.2)); }
+  .ecg-trace.head { stroke-width: 4.5px; filter: drop-shadow(0 0 6px rgba(188,0,0,.9)); }
   .ecg-trace.old { opacity: .22; }
   @media (max-width: 700px) { .ecg { height: 60px; } }
 </style>

@@ -12,13 +12,13 @@ import pins from '../data/map-pins.json';
           {pins.map(([x, y], i) => <span class="pin" style={`left:${x}%;top:${y}%;transition-delay:${i * 70}ms`}></span>)}
         </div>
         <div class="nat-panel">
-          <span class="nat-badge">Ook op jou locatie</span>
-          <p class="nat-quote">“Bij u op het bedrijf of op een externe locatie in de buurt: we trainen door heel Nederland, van Groningen tot Maastricht. Vanaf vijf deelnemers komen we naar u toe, met alle oefenmaterialen. Zo oefent uw team precies daar waar het straks moet handelen.”</p>
+          <span class="nat-badge">Ook op jouw locatie</span>
+          <p class="nat-quote">Bij u op het bedrijf of op een externe locatie in de buurt: we trainen door heel Nederland, van Groningen tot Maastricht. Vanaf vijf deelnemers komen we naar u toe, met alle oefenmaterialen. Zo oefent uw team precies daar waar het straks moet handelen.</p>
           <a class="btn btn-plan" href="/contact">Plan met Dennis</a>
         </div>
         <svg class="nat-arrow" viewBox="0 0 640 372" fill="none" aria-hidden="true">
           <defs>
-            <linearGradient id="nat-arrow-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff3b3b"/><stop offset="1" stop-color="#bc0000"/></linearGradient>
+            <linearGradient id="nat-arrow-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d93a3a"/><stop offset="1" stop-color="#bc0000"/></linearGradient>
           </defs>
           <path class="arrow-line" d="M26 34 C 120 320, 330 372, 526 160" stroke="url(#nat-arrow-g)" stroke-width="9" stroke-linecap="round" pathLength="1"/>
           <path class="arrow-head" d="M548 136 L505 150 L537 180 Z" fill="#bc0000"/>
@@ -34,7 +34,7 @@ import pins from '../data/map-pins.json';
 
 <style>
   /* ---------- Landelijk ---------- */
-  .national { background: linear-gradient(181deg, rgba(0,0,0,0) 0%, rgba(255,0,0,.07) 100%), #fff; }
+  .national { background: linear-gradient(181deg, rgba(0,0,0,0) 0%, rgba(188,0,0,.07) 100%), #fff; }
   .nat-inner { padding-top: 30px; padding-bottom: 20px; }
   .nat-inner h2 { font-family: var(--f-head); font-weight: 800; font-size: var(--t-display); text-align: center; line-height: 1.2; padding-left: 20px; margin: 0 0 -6px; }
   .nat-stage { position: relative; height: 660px; margin-top: 0; }
@@ -47,8 +47,8 @@ import pins from '../data/map-pins.json';
     position: absolute; left: 197px; top: -25px; height: 59px; padding: 0 35px; border-radius: 32px;
     background: var(--c-pink); color: var(--c-red); font-family: var(--f-head); font-weight: 800; font-size: var(--t-h3); display: inline-flex; align-items: center; box-shadow: 0 10px 20px -8px rgba(188,0,0,.35); z-index: 1;
   }
-  .nat-quote { position: absolute; left: 174px; top: 63px; width: 544px; font-family: var(--f-body); font-weight: 100; font-style: italic; font-size: var(--t-lg); line-height: 1.2; margin: 0; }
-  .nat-panel .btn { position: absolute; left: 174px; top: 221px; }
+  .nat-quote { position: absolute; left: 174px; top: 63px; width: 544px; font-family: var(--f-body); font-weight: 400; font-size: var(--t-lg); line-height: 1.45; margin: 0; }
+  .nat-panel .btn { position: absolute; left: 174px; top: 250px; }
   .nat-arrow { position: absolute; left: 386px; top: 340px; width: 640px; height: 372px; z-index: 2; filter: drop-shadow(0 8px 10px rgba(0,0,0,.18)); }
   .arrow-line { stroke-dasharray: 1; stroke-dashoffset: 1; }
   .arrow-head { opacity: 0; transform-origin: 548px 136px; transform: scale(.4); }
@@ -66,23 +66,27 @@ import pins from '../data/map-pins.json';
   .c2 { left: 1204px; top: 524px; width: 81px; }
   .c3 { left: 1178px; top: 578px; width: 52px; }
 
-  @media (max-width: 1420px) { .c1 { left: 1096px; } .c2 { left: 1166px; } .c3 { left: 1146px; } }
-  @media (max-width: 1300px) {
-    .nat-stage { height: auto; display: flex; flex-direction: column; gap: 24px; margin-top: 40px; }
-    .nat-inner h2 { line-height: 1.2; }
-    .nat-map, .nat-panel, .nat-photo, .nat-cross, .nat-arrow { position: static; }
-    .nat-map { position: relative; left: auto; top: auto; width: min(464px, 80%); height: auto; aspect-ratio: 464 / 580; align-self: center; }
-    .nat-panel { width: 100%; height: auto; padding: 50px 24px 30px; }
-    .nat-badge { position: absolute; left: 24px; top: -25px; }
-    .nat-quote { position: static; width: auto; }
+  /* Laptops (13-14 inch): de compositie blijft intact en schaalt mee in plaats van te stapelen */
+  .nat-stage { width: 1270px; margin-inline: auto; }
+  @media (max-width: 1420px) { .nat-stage { zoom: .92; } }
+  @media (max-width: 1300px) { .nat-stage { zoom: .84; } }
+  @media (max-width: 1180px) { .nat-stage { zoom: .76; } }
+  @media (max-width: 1080px) { .nat-stage { zoom: .7; } }
+  @media (max-width: 1000px) {
+    .nat-stage { zoom: 1; width: auto; height: auto; display: flex; flex-direction: column; gap: 40px; margin-top: 32px; }
+    .nat-map, .nat-photo, .nat-cross, .nat-arrow { position: static; }
+    .nat-map { position: relative; left: auto; top: auto; width: min(400px, 80%); height: auto; aspect-ratio: 464 / 580; align-self: center; }
+    .nat-panel { position: relative; left: auto; top: auto; width: 100%; height: auto; padding: 52px 24px 28px; }
+    .nat-badge { left: 24px; top: -25px; }
+    .nat-quote { position: static; width: auto; max-width: 62ch; }
     .nat-panel .btn { position: static; margin-top: 20px; }
     .nat-arrow, .nat-cross { display: none; }
-    .nat-photo { align-self: flex-end; }
+    .nat-photo { position: relative; left: auto; top: auto; align-self: flex-end; margin-top: -90px; margin-right: 8px; width: 220px; height: 220px; }
   }
   @media (max-width: 700px) {
     .nat-inner h2 { font-size: 30px; }
     .nat-badge { font-size: 22px; height: 48px; padding: 0 20px; }
-    .nat-photo { width: 200px; height: 200px; }
+    .nat-photo { width: 200px; height: 200px; margin-top: 0; align-self: center; }
   }
 </style>
 

@@ -73,6 +73,7 @@ export const navRight = [
     ],
   },
   { label: 'Contact', href: '/contact' },
+  { label: 'Login', href: 'https://academy.beginbhv.com', external: true },
 ];
 
 export const usps = [

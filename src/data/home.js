@@ -18,12 +18,12 @@ export const stats = [
 
 // Klantlogo-balk. PLACEHOLDERS: vervang src door echte logo's in public/images/klanten/ (png of svg, liefst zwart of grijs).
 export const clientLogos = [
-  { name: 'Klant 1', src: '/images/klanten/placeholder-1.svg' },
-  { name: 'Klant 2', src: '/images/klanten/placeholder-2.svg' },
-  { name: 'Klant 3', src: '/images/klanten/placeholder-3.svg' },
-  { name: 'Klant 4', src: '/images/klanten/placeholder-4.svg' },
-  { name: 'Klant 5', src: '/images/klanten/placeholder-5.svg' },
-  { name: 'Klant 6', src: '/images/klanten/placeholder-6.svg' },
+  // Revisie dec 2026: logo-bestanden volgen nog. De balk verschijnt zodra er minstens één src is ingevuld.
+  { name: 'Rouwservice', src: '' },
+  { name: 'Burger Support', src: '' },
+  { name: 'M.E.P. Security', src: '' },
+  { name: 'Obtained', src: '' },
+  { name: 'Doctor Face', src: '' },
 ];
 
 // "Waarom BeginBHV"
